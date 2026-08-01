@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Untuk Kamu 💐</title>
+
+<style>
+
+/* =========================
+   DASAR
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(
+        180deg,
+        #ffe8f1,
+        #fff8fb,
+        #ffeaf2
+    );
+
+    color: #633747;
+    font-family: Georgia, "Times New Roman", serif;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   OPENING
+========================= */
+
+.opening {
+    min-height: 100svh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+.opening-content {
+    max-width: 420px;
+
+    animation: fadeIn 1.5s ease;
+}
+
+.opening h1 {
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+.opening p {
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    color: #805264;
+}
+
+.open-button {
+    margin-top: 25px;
+
+    padding: 15px 30px;
+
+    border: none;
+    border-radius: 50px;
+
+    background: #d96d91;
+
+    color: white;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px
+        rgba(180,70,110,.25);
+
+    transition: .3s;
+}
+
+.open-button:active {
+    transform: scale(.94);
+}
+
+
+/* =========================
+   BOUQUET
+========================= */
+
+.bouquet-section {
+
+    min-height: 100svh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 70px 20px;
+}
+
+.bouquet-content {
+    width: 100%;
+    max-width: 550px;
+}
+
+.bouquet-content h2 {
+    font-size: 34px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   GAMBAR BUKET
+========================= */
+
+.bouquet-image {
+
+    display: block;
+
+    width: 90vw;
+
+    max-width: 430px;
+
+    height: auto;
+
+    margin: 20px auto;
+
+    /*
+    Posisi gambar
+    */
+
+    position: relative;
+
+    top: 0px;
+
+    left: 0px;
+
+    /*
+    Bayangan lembut
+    */
+
+    filter:
+        drop-shadow(
+            0 18px 25px
+            rgba(80,30,50,.18)
+        );
+
+    /*
+    Animasi sedikit naik turun
+    */
+
+    animation:
+        bouquetFloat 4s
+        ease-in-out infinite;
+}
+
+
+/* =========================
+   DESKRIPSI BUKET
+========================= */
+
+.bouquet-description {
+
+    max-width: 350px;
+
+    margin: 20px auto;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+.to-you-button {
+
+    padding: 14px 28px;
+
+    border-radius: 50px;
+
+    border: 1px solid #d77b98;
+
+    background: rgba(255,255,255,.6);
+
+    color: #9b4e6b;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   SURAT
+========================= */
+
+.letter-section {
+
+    padding: 80px 20px 100px;
+}
+
+.letter {
+
+    width: 100%;
+
+    max-width: 620px;
+
+    margin: auto;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        .92
+    );
+
+    padding:
+        35px 25px;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 15px 40px
+        rgba(100,40,60,.12);
+}
+
+
+/* Judul surat */
+
+.letter h2 {
+
+    text-align: center;
+
+    font-size: 30px;
+
+    margin-top: 0;
+
+    margin-bottom: 35px;
+}
+
+
+/* Isi surat */
+
+.letter p {
+
+    font-size: 17px;
+
+    line-height: 2;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   TANDA TANGAN
+========================= */
+
+.signature {
+
+    text-align: center;
+
+    margin-top: 45px;
+
+    font-size: 20px;
+}
+
+
+/* =========================
+   ENDING
+========================= */
+
+.ending {
+
+    min-height: 100svh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+.ending-content {
+
+    max-width: 430px;
+}
+
+.ending h2 {
+
+    font-size: 35px;
+}
+
+.ending p {
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.9;
+
+    font-size: 15px;
+}
+
+
+/* =========================
+   ANIMASI
+========================= */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+@keyframes bouquetFloat {
+
+    0%,100% {
+
+        transform:
+            translateY(0);
+    }
+
+    50% {
+
+        transform:
+            translateY(-8px);
+    }
+}
+
+
+/* =========================
+   HEART
+========================= */
+
+.heart {
+
+    position: fixed;
+
+    bottom: -30px;
+
+    pointer-events: none;
+
+    z-index: 100;
+
+    animation:
+        heartUp
+        linear
+        forwards;
+}
+
+@keyframes heartUp {
+
+    from {
+
+        transform:
+            translateY(0);
+
+        opacity: 1;
+    }
+
+    to {
+
+        transform:
+            translateY(-110vh);
+
+        opacity: 0;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =================================================
+     OPENING
+================================================= -->
+
+<section class="opening">
+
+    <div class="opening-content">
+
+        <p>
+            A LITTLE SURPRISE FOR YOU
+        </p>
+
+        <h1>
+            💌
+        </h1>
+
+        <h1>
+            For You
+        </h1>
+
+        <p>
+
+            Aku punya sesuatu kecil
+            yang ingin aku kasih ke kamu.
+
+            <br>
+
+            Walaupun kita jauh,
+            semoga ini bisa sampai
+            ke kamu. 💗
+
+        </p>
+
+
+        <button
+            class="open-button"
+            onclick="openBouquet()"
+        >
+
+            Buka Bouquet 💐
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     BOUQUET
+================================================= -->
+
+<section
+    class="bouquet-section"
+    id="bouquet"
+>
+
+    <div class="bouquet-content">
+
+
+        <h2>
+            💐 Untuk Kamu
+        </h2>
+
+
+        <!--
+        ================================================
+        GAMBAR BUKET
+
+        Pastikan file:
+
+        bouquet.png
+
+        berada satu folder dengan index.html
+
+        ================================================
+        -->
+
+        <img
+            src="bouquet.png"
+            alt="Bouquet untuk kamu"
+            class="bouquet-image"
+        >
+
+
+        <p class="bouquet-description">
+
+            Andaaii ajaa aku bisa memberikan ini
+            secara langsung, mungkin aku akan
+            memberikannya sambil bilang...
+
+            <br><br>
+
+            "Ini buat kamu sayangg." ❤️
+
+        </p>
+
+
+        <button
+            class="to-you-button"
+            onclick="openLetter()"
+        >
+
+            Untuk Kamu 💌
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     SURAT
+================================================= -->
+
+<section
+    class="letter-section"
+    id="letter"
+>
+
+    <div class="letter">
+
+
+        <h2>
+            Untuk Kamu sayanggkuuww 🤍
+        </h2>
+
+
+        <!--
+        ================================================
+        TULIS PESAN PANJANG KAMU DI SINI
+        ================================================
+        -->
+
+
+        <p>
+
+            HAYAYYAYAYYA SAYANGGG
+            HAPPY GIRLFRIENDS DAYYYY SAYANGGGG 🥳🥳🤍❤❤
+
+        </p>
+
+
+        <p>
+
+            HARI INI AKU CUMA MAU BILANG, AKU BERSYUKUR BANGET BISA KENAL SAMA KAMU, 
+            BISA DEKET SAMA KAMU, DAN BISA PUNYA KAMU DI HIDUP AKU.
+            MUNGKIN KITA KETEMU DARI ROBLOX, TAPI AKU 
+            GAK PERNAH NYANGKA KALAU DARI PERTEMUAN ITU BISA ADA SESEORANG
+            YANG JADI SEBERARTI KAMU SEKARANG
+            
+            
+
+        </p>
+
+
+        <p>
+
+            AKU TAU HUBUNGAN KITA MASIH JAUH, KITA JUGA BELUM BISA SERING KETEMU LANGSUNG,
+            TAPI JARAK ITU GAK BIKIN PERASAAN AKU KE KAMU JADI KURANG. MALAH DARI SINI AKU BELAJAR 
+            KALAU RASA SAYANG ITU BUKAN CUMA TENTANG BISA SELALU ADA DI SAMPING SESEORANG, TAPI JUGA 
+            TENTANG TETAP PEDULI,
+            TETAP MENGHARGAI, TETAP MENJAGA, DAN TETAP MEMILIH ORANG ITU WALAU ADA JARAK DI ANTARA KITA
+
+        </p>
+
+
+        <p>
+
+            AKU JUGA MAU MINTA MAAF KALAU SELAMA INI AKU PERNAH BIKIN KAMU KECEWA, BIKIN KAMU SEDIH, 
+            ATAU ADA SIKAP AKU YANG BIKIN KAMU NGERASA KURANG DIHARGAI. AKU MASIH BELAJAR 
+            JADI YANG LEBIH BAIK, DAN AKU GAK MAU CUMA BILANG SAYANG, 
+            TAPI AKU JUGA MAU BUKTIIN LEWAT CARA AKU MEMPERLAKUKAN KAMU
+
+        </p>
+
+
+        <p>
+
+            TERIMA KASIH UDAH MAU NERIMA AKU APA ADANYA. TERIMA KASIH UDAH MAU DENGERIN CERITA AKU. 
+            TERIMA KASIH UDAH NEMENIN AKU. TERIMA KASIH UDAH BIKIN AKU KETAWA. 
+            TERIMA KASIH UDAH BIKIN HARI-HARI AKU TERASA LEBIH BERWARNA. 
+            DAN TERIMA KASIH KARENA KAMU UDAH JADI 
+            SESEORANG YANG BISA BIKIN AKU NGERASA, “ternyata rasanya gini disayang sama seseorang".
+
+        </p>
+
+
+        <p>
+
+            MESKIPUN KITA LDR, MESKIPUN KITA GAK BISA SETIAP SAAT ADA DI TEMPAT YANG SAMA, 
+            MESKIPUN KITA BELUM BISA KETEMU LANGSUNG, ITU GAK PERNAH BIKIN KAMU JADI KURANG BERARTI 
+            BUAT AKU. MALAH DARI JARAK INI AKU BELAJAR BANYAK HAL. AKU BELAJAR BUAT SABAR, BUAT SALING PERCAYA, BUAT NGERTIIN KAMU, 
+            DAN BUAT TETAP MENJAGA HUBUNGAN KITA WALAU KITA GAK BISA SELALU ADA DI SAMPING SATU SAMA LAIN
+
+        </p>
+
+
+        <p>
+
+            AKU GAK TAU SEJAUH APA PERJALANAN KITA NANTI. AKU GAK TAU APA YANG 
+            AKAN TERJADI DI MASA DEPAN. TAPI AKU TAU SATU HAL: SELAMA KITA MASIH BISA SALING MENGHARGAI, 
+            SALING MENJAGA, SALING JUJUR, DAN SALING BERUSAHA, 
+            AKU MAU TERUS NIKMATIN SETIAP MOMEN YANG KITA PUNYA SEKARANG
+
+        </p>
+
+
+        <p>
+
+            JADI SEKALI LAGI, HAPPY GIRLFRIENDS DAYYYY BUAT 
+            CEWEK YANG PALING BERARTI BUAT AKU 💗💗💗
+
+        </p>
+
+
+        <p>
+
+            AKU SAYANG BANGET SAMA KAMU, SAYANGGG. JANGAN PERNAH NGERASA 
+            KAMU GAK BERARTI, KARENA BUAT AKU KAMU ITU SPESIAL BANGET
+
+        </p>
+
+
+        <p>
+
+            AKU SAYANG BANGET SAMA KAMU SAYANGGGG 
+            LEBIH DARI YANG BISA AKU JELASIN LEWAT KALIMAT INI.
+
+        </p>
+
+
+        <p>
+
+            HAPPY GIRLFRIENDS DAYYYY SAYAANGGGKUUUWWW BUBUUBBKUUU PACALLL AKUUWW MY BEBEEEE
+            CINTAAKUUW 💐💗🌷
+
+        </p>
+
+
+        <p>
+
+            Dan mungkin suatu hari nanti,
+            ketika jarak bukan lagi masalah,
+
+            aku ingin memberikan bouquet
+            seperti ini secara langsung.
+
+        </p>
+
+
+        <p>
+
+            Sampai hari itu datang,
+            jaga diri baik-baik ya.
+
+        </p>
+
+
+        <p>
+
+            Dan jangan lupa...
+
+            <br><br>
+
+            Kamu selalu punya seseorang
+            yang berharap kamu baik-baik saja. ❤️
+
+        </p>
+
+
+        <div class="signature">
+
+            With love,
+
+            <br><br>
+
+            <strong>
+                From fayyi 💌
+            </strong>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     ENDING
+================================================= -->
+
+<section class="ending">
+
+    <div class="ending-content">
+
+
+        <h2>
+            🌷 Until We Meet
+        </h2>
+
+
+        <p>
+
+            Mungkin sekarang kita masih
+            dipisahkan oleh jarak.
+
+            <br><br>
+
+            Tapi semoga suatu hari nanti,
+            aku nggak perlu lagi mengirimkan
+            bouquet lewat layar.
+
+            <br><br>
+
+            Karena saat itu,
+            aku bisa memberikan bunganya
+            langsung kepada kamu.
+
+            <br><br>
+
+            Sampai saat itu tiba...
+
+            <br><br>
+
+            Tetap jaga diri ya sayang. ❤️
+
+        </p>
+
+
+        <h1>
+            💐❤️
+        </h1>
+
+
+    </div>
+
+</section>
+
+
+
+<script>
+
+
+/* ================================================
+   BUKA BOUQUET
+================================================ */
+
+function openBouquet() {
+
+    document
+        .getElementById("bouquet")
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+
+}
+
+
+/* ================================================
+   BUKA SURAT
+================================================ */
+
+function openLetter() {
+
+    document
+        .getElementById("letter")
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+
+}
+
+
+/* ================================================
+   HEART TERBANG
+================================================ */
+
+function createHeart() {
+
+    const heart =
+        document.createElement("div");
+
+
+    const emojis = [
+
+        "❤️",
+        "💗",
+        "💕",
+        "💖",
+        "💞",
+        "✨"
+
+    ];
+
+
+    heart.className =
+        "heart";
+
+
+    heart.innerHTML =
+        emojis[
+            Math.floor(
+                Math.random()
+                * emojis.length
+            )
+        ];
+
+
+    heart.style.left =
+        Math.random() * 100
+        + "vw";
+
+
+    heart.style.fontSize =
+        (12 +
+        Math.random() * 18)
+        + "px";
+
+
+    heart.style.animationDuration =
+        (5 +
+        Math.random() * 5)
+        + "s";
+
+
+    document.body.appendChild(
+        heart
+    );
+
+
+    setTimeout(
+        () => heart.remove(),
+        10000
+    );
+
+}
+
+
+/* Hati muncul setiap 1.2 detik */
+
+setInterval(
+    createHeart,
+    1200
+);
+
+</script>
+
+
+</body>
+</html>
